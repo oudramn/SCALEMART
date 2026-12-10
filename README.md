@@ -33,3 +33,8 @@ This is a static front-end. The cart stores preview selections in browser storag
 ## GitHub Pages
 
 The repository includes a manual GitHub Actions workflow at `.github/workflows/pages.yml`. To publish a live Pages URL, open **Settings → Pages** in this repository and set the build/deployment source to **GitHub Actions**. Then open **Actions → Deploy static website to GitHub Pages → Run workflow**. The connected GitHub integration can push source files but could not enable the Pages site through repository settings.
+
+
+## Layout and typography
+
+The shared stylesheet implements a viewport-height flex page frame. Short pages let the content region expand so the footer rests at the bottom of the screen; longer pages scroll naturally with the footer after the content. The footer is not fixed over page content. Typography uses Barlow Condensed for display headings and product titles, paired with Source Sans 3 for body text and controls.
