@@ -1,6 +1,6 @@
-# ScaleMart — Front-end website
+# Scale Mart International Ltd — front-end website
 
-A connected, multi-page front-end website for ScaleMart, built with semantic HTML, shared CSS and vanilla JavaScript.
+A connected, multi-page front-end website for Scale Mart International Ltd, built with semantic HTML, shared CSS and vanilla JavaScript.
 
 ## Run locally
 
@@ -16,7 +16,7 @@ Open `index.html` in a modern browser. For the best development experience, use 
 - `cart.html` — Browser-local cart preview
 - `industries.html` — Applications / industries
 - `industry-detail.html?industry=...` — Application detail
-- `about.html` — About ScaleMart
+- `about.html` — About Scale Mart International Ltd
 - `news.html` — Buying guides / insights
 - `news-article.html?article=...` — Article detail
 - `support.html` — Support and FAQs
@@ -28,7 +28,7 @@ All pages share `site.css` and `site.js`. The page shell uses a flex-based stick
 
 ## Scope and production notes
 
-This is a static front-end. The cart stores preview selections in browser storage; it does not process payments, reserve stock, calculate live tax/shipping or create fulfilment orders. Contact forms open a prefilled email in the visitor's email client; no server-side form endpoint is configured. Product prices/configurations can change; confirm them against the corresponding ScaleMart listing before publication. External manufacturer/distributor product photography and image reuse permissions should be confirmed by ScaleMart before production launch. See `IMAGE-SOURCES.md`.
+This is a static front-end. The cart stores preview selections in browser storage; it does not process payments, reserve stock, calculate live tax/shipping or create fulfilment orders. The contact form validates the enquiry and opens WhatsApp with a prefilled message to +256 776 455072. The visitor reviews and sends it in WhatsApp; no enquiry is stored on a server. Product prices/configurations can change; confirm them against the company-confirmed inventory and pricing before publication. External manufacturer/distributor product photography and image reuse permissions should be confirmed by Scale Mart International Ltd before production launch. See `IMAGE-SOURCES.md`.
 
 ## GitHub Pages
 
@@ -38,3 +38,16 @@ The repository includes a manual GitHub Actions workflow at `.github/workflows/p
 ## Layout and typography
 
 The shared stylesheet implements a viewport-height flex page frame. Short pages let the content region expand so the footer rests at the bottom of the screen; longer pages scroll naturally with the footer after the content. The footer is not fixed over page content. Typography uses Barlow Condensed for display headings and product titles, paired with Source Sans 3 for body text and controls.
+
+
+## Current Uganda contact information
+
+- Main phone: **0706 317841**
+- WhatsApp: **+256 776 455072**
+- Locations: **Wilson Road / Zaid Complex near Arua Park, Kampala** and **Natete along Nalukolongo Road near Shell, Kampala**
+- X and Instagram: **@scale_mart**
+- Website: **https://scalemartint.com/**
+
+The site header and footer show the Kampala contact points on all pages. The enquiry form hands the enquiry to WhatsApp.
+
+**Production data warning:** the product cards and demonstration catalogue have not yet been reconciled to Scale Mart International Ltd's actual Uganda stock, local prices, images or product specifications. Confirm or replace the legacy catalogue before accepting orders.
