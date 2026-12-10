@@ -1,8 +1,8 @@
 # Image sources and usage notes
 
-## Local hero and fallback artwork
+## Hero and fallback artwork
 
-- `assets/scalemart-warehouse-hero.webp` is a newly generated illustrative warehouse scene showing a commercial floor scale. It is not a photograph of ScaleMart's premises, staff or actual inventory.
+- The hero image uses ScaleMart's Pennsylvania 7600 product catalogue image hosted on the ScaleMart BigCommerce CDN: https://cdn11.bigcommerce.com/s-errhy7umuu/images/stencil/1920w/products/12132/29882/pennsylvania-scale-7600-100-ao-bench-counting-scale-w-analog-output-factory-installed-100-lb-x-0.01-lb-ntep-class-iii__38380.1649966216.jpg?c=2
 - `assets/scale-fallback.svg` is original fallback artwork used when a remote catalogue photograph is unavailable.
 
 ## Product catalogue photography
