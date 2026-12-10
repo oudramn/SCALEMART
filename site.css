@@ -53,3 +53,75 @@ h2,h3,h4{font-weight:600}
 @media(max-width:560px){
   .footer p,.footer a{font-size:12px}
 }
+
+
+/* ---------------------------------------------------------------
+   Site frame: short pages fill the viewport; long pages scroll
+   naturally. The footer remains in normal document flow.
+---------------------------------------------------------------- */
+html {
+  min-height: 100%;
+}
+body {
+  min-height: 100vh;
+  min-height: 100svh;
+  display: flex;
+  flex-direction: column;
+}
+body > main#main {
+  flex: 1 0 auto;
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  min-height: 0;
+}
+body > main#main > .section:last-child {
+  flex: 1 0 auto;
+}
+body > .cta-band {
+  flex: 0 0 auto;
+}
+body > footer.footer {
+  flex: 0 0 auto;
+  width: 100%;
+  margin-top: 0;
+  position: relative;
+}
+
+/* Deliberate typography for a specialist weighing-equipment retailer.
+   Barlow Condensed gives display text an industrial catalogue character;
+   Source Sans 3 keeps product details and long-form reading comfortable. */
+body,
+button,
+input,
+select,
+textarea {
+  font-family: 'Source Sans 3', Arial, sans-serif;
+}
+h1, h2, h3, h4,
+.brand-mark, .brand-name, .hero-badge b, .trust-item b,
+.product-title, .product-price, .brand-pill, .brand-card strong,
+.hero-aside b, .detail-price, .article-image,
+.article-content blockquote, .contact-card a,
+.contact-card strong, .faq-item summary {
+  font-family: 'Barlow Condensed', 'Arial Narrow', Arial, sans-serif;
+}
+h1 {
+  font-weight: 700;
+  letter-spacing: -0.01em;
+}
+h2, h3, h4 {
+  font-weight: 600;
+  letter-spacing: 0;
+}
+p {
+  font-size: 16px;
+  line-height: 1.68;
+}
+.product-title {
+  font-size: 16px;
+  line-height: 1.35;
+}
+.footer {
+  width: 100%;
+}
