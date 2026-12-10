@@ -1,0 +1,142 @@
+{
+  "brand": "ScaleMart",
+  "currency": "USD",
+  "note": "Curated front-end preview catalogue. Confirm current price, configuration, specifications and stock against the live ScaleMart listing.",
+  "products": [
+    {
+      "slug": "pennsylvania-7600-50hr",
+      "name": "Pennsylvania 7600-50HR Counting Scale",
+      "sku": "7600-50HR",
+      "brand": "Pennsylvania Scale Company",
+      "category": "counting-scales",
+      "price": "$997.50",
+      "live_url": "https://scalemart.com/product/pennsylvania-7600-50hr-7600-series-bench-count-weigh-scale-12-x-14/"
+    },
+    {
+      "slug": "pennsylvania-7600-20hr-eo",
+      "name": "Pennsylvania 7600-20HR EO Counting Scale",
+      "sku": "7600-20HR EO",
+      "brand": "Pennsylvania Scale Company",
+      "category": "counting-scales",
+      "price": "$1,098.90",
+      "live_url": "https://scalemart.com/shop/"
+    },
+    {
+      "slug": "pennsylvania-7600-20hr-wifi",
+      "name": "Pennsylvania 7600-20HR Wi-Fi Counting Scale",
+      "sku": "7600-20HR WIFI",
+      "brand": "Pennsylvania Scale Company",
+      "category": "counting-scales",
+      "price": "$1,131.90",
+      "live_url": "https://scalemart.com/shop/"
+    },
+    {
+      "slug": "health-o-meter-500kl",
+      "name": "Health o meter 500KL Eye-Level Digital Scale",
+      "sku": "500KL",
+      "brand": "Health o meter",
+      "category": "medical-scales",
+      "price": "$431.00–$624.00",
+      "live_url": "https://scalemart.com/product/healthometer-500kl-eye-level-digital-scale/"
+    },
+    {
+      "slug": "health-o-meter-499kl",
+      "name": "Health o meter 499KL Digital Waist-High Scale",
+      "sku": "499KL",
+      "brand": "Health o meter",
+      "category": "medical-scales",
+      "price": "$326.00–$439.00",
+      "live_url": "https://scalemart.com/product/healthometer-499kl-digital-waist-high-scale/"
+    },
+    {
+      "slug": "pennsylvania-ss6600-floor-scale",
+      "name": "Pennsylvania SS6600 Stainless Steel Floor Scale",
+      "sku": "SS6600 Series",
+      "brand": "Pennsylvania Scale Company",
+      "category": "floor-scales",
+      "price": "Request pricing",
+      "live_url": "https://scalemart.com/product-category/industrial-scales/"
+    },
+    {
+      "slug": "pennsylvania-m6600-4848-5k",
+      "name": "Pennsylvania M6600-4848-5K Heavy-Duty Base",
+      "sku": "M6600-4848-5K",
+      "brand": "Pennsylvania Scale Company",
+      "category": "floor-scales",
+      "price": "$1,895.00",
+      "live_url": "https://scalemart.com/product-category/industrial-scales/"
+    },
+    {
+      "slug": "pennsylvania-m64-curbside-checkin",
+      "name": "Pennsylvania M64 Curbside Check-In Scale System",
+      "sku": "M64CS-1824-1K",
+      "brand": "Pennsylvania Scale Company",
+      "category": "shipping-scales",
+      "price": "$1,679.70",
+      "live_url": "https://scalemart.com/product-category/shipping-scales/"
+    },
+    {
+      "slug": "adam-1010017689",
+      "name": "Adam 1010017689 Precision Weighing Scale",
+      "sku": "1010017689",
+      "brand": "Adam Equipment",
+      "category": "precision-balances",
+      "price": "$2,211.95",
+      "live_url": "https://scalemart.com/product/adam-1010017689/"
+    },
+    {
+      "slug": "adam-shs-crane-scale",
+      "name": "Adam SHS Crane Scale",
+      "sku": "SHS Series",
+      "brand": "Adam Equipment",
+      "category": "crane-hanging-scales",
+      "price": "Request pricing",
+      "live_url": "https://scalemart.com/shop/"
+    },
+    {
+      "slug": "ravas-pallet-jack-scale",
+      "name": "RAVAS Integrated Pallet Truck Scale",
+      "sku": "RAVAS Series",
+      "brand": "RAVAS",
+      "category": "specialty-scales",
+      "price": "Request pricing",
+      "live_url": "https://scalemart.com/brand/ravas/"
+    },
+    {
+      "slug": "adam-eab-analytical-balance",
+      "name": "Adam Equipment Analytical Balance",
+      "sku": "EAB Series",
+      "brand": "Adam Equipment",
+      "category": "precision-balances",
+      "price": "Explore options",
+      "live_url": "https://scalemart.com/brand/adam-equipment/"
+    },
+    {
+      "slug": "adam-cpwplus-parcel-scale",
+      "name": "Adam CPWplus Parcel Scale",
+      "sku": "CPWplus Series",
+      "brand": "Adam Equipment",
+      "category": "shipping-scales",
+      "price": "Request pricing",
+      "live_url": "https://scalemart.com/shop/"
+    },
+    {
+      "slug": "adam-retail-price-computing-scale",
+      "name": "Adam SWZ-6Da Price Computing Retail Scale",
+      "sku": "SWZ-6Da",
+      "brand": "Adam Equipment",
+      "category": "retail-scales",
+      "price": "Request pricing",
+      "live_url": "https://scalemart.com/shop/"
+    },
+    {
+      "slug": "pennsylvania-56731a-column",
+      "name": "Pennsylvania 56731A Powder-Coated Column",
+      "sku": "56731A",
+      "brand": "Pennsylvania Scale Company",
+      "category": "load-cells-components",
+      "price": "$288.75",
+      "live_url": "https://scalemart.com/product/pennsylvania-56731a/"
+    }
+  ]
+}
