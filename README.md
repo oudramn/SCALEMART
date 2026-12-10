@@ -24,7 +24,7 @@ Open `index.html` in a modern browser. For the best development experience, use 
 
 ## Source structure
 
-All pages share `site.css` and `site.js`. Images and SVG fallbacks are in `assets/`. Catalogue data is documented in `DATA-CATALOG.json`.
+All pages share `site.css` and `site.js`. A local SVG fallback is in `assets/`; product and hero photography is loaded from the ScaleMart/manufacturer catalogue CDN and therefore requires an internet connection. Curated product summary data is documented in `DATA-CATALOG.json`.
 
 ## Scope and production notes
 
