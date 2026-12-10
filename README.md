@@ -24,7 +24,7 @@ Open `index.html` in a modern browser. For the best development experience, use 
 
 ## Source structure
 
-All pages share `site.css` and `site.js`. The page shell uses a flex-based sticky-footer layout: short pages keep the footer at the viewport bottom, while longer pages let it follow the content. Typography uses Source Sans 3 for reading and Roboto Condensed for headings and compact product labels. A local SVG fallback is in `assets/`; product and hero photography is loaded from the ScaleMart/manufacturer catalogue CDN and therefore requires an internet connection. Curated product summary data is documented in `DATA-CATALOG.json`.
+All pages share `site.css` and `site.js`. The page shell uses a flex-based sticky-footer layout: short pages keep the footer at the viewport bottom, while longer pages let it follow the content. Typography uses Source Sans 3 for body text and Barlow Condensed for display headings and product labels. A local SVG fallback is in `assets/`; product and hero photography is loaded from the manufacturer/distributor catalogue image sources and therefore requires an internet connection. Curated product summary data is documented in `DATA-CATALOG.json`.
 
 ## Scope and production notes
 
