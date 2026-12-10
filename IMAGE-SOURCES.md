@@ -24,3 +24,8 @@ Product images are loaded from manufacturer/distributor catalogue image URLs for
 | Adam SWZ-6Da retail scale | https://www.scalesgalore.com/Product/Adam-Equipment-SWZ6Da-Price-Computing-Retail-Scale-Legal-for-Trade-3-x-0001lb-and-6-x-0002lb-px63999.cfm |
 
 The live ScaleMart product/category URLs are linked from product cards and the product catalogue data. Current pricing, availability, exact model options and specifications should be checked against the live ScaleMart listing before ordering.
+
+
+## Important brand/location note
+
+The website's contact identity is Scale Mart International Ltd in Kampala, Uganda. The older product images listed above came from a previous demonstration catalogue and are not confirmed as the Ugandan company's own inventory or approved marketing photography. Replace these with company-approved product images or confirm the right to reuse them before production publication.
