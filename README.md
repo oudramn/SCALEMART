@@ -1,0 +1,35 @@
+# ScaleMart — Front-end website
+
+A connected, multi-page front-end website for ScaleMart, built with semantic HTML, shared CSS and vanilla JavaScript.
+
+## Run locally
+
+Open `index.html` in a modern browser. For the best development experience, use VS Code Live Server or run `python -m http.server 8000` and visit `http://localhost:8000`.
+
+## Pages
+
+- `index.html` — Home
+- `products.html` — Product catalogue
+- `product-category.html?category=...` — Category view
+- `product-detail.html?product=...` — Product detail
+- `brands.html` — Brand directory
+- `cart.html` — Browser-local cart preview
+- `industries.html` — Applications / industries
+- `industry-detail.html?industry=...` — Application detail
+- `about.html` — About ScaleMart
+- `news.html` — Buying guides / insights
+- `news-article.html?article=...` — Article detail
+- `support.html` — Support and FAQs
+- `contact.html` — Contact and enquiries
+
+## Source structure
+
+All pages share `site.css` and `site.js`. Images and SVG fallbacks are in `assets/`. Catalogue data is documented in `DATA-CATALOG.json`.
+
+## Scope and production notes
+
+This is a static front-end. The cart stores preview selections in browser storage; it does not process payments, reserve stock, calculate live tax/shipping or create fulfilment orders. Contact forms open a prefilled email in the visitor's email client; no server-side form endpoint is configured. Product prices/configurations can change; confirm them against the corresponding ScaleMart listing before publication. External manufacturer/distributor product photography and image reuse permissions should be confirmed by ScaleMart before production launch. See `IMAGE-SOURCES.md`.
+
+## GitHub Pages
+
+The repository includes a GitHub Actions workflow at `.github/workflows/pages.yml`. Once GitHub Pages is configured to use **GitHub Actions** as its deployment source, pushes to `main` deploy the static website.
