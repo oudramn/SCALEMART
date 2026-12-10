@@ -32,4 +32,4 @@ This is a static front-end. The cart stores preview selections in browser storag
 
 ## GitHub Pages
 
-The repository includes a GitHub Actions workflow at `.github/workflows/pages.yml`. Once GitHub Pages is configured to use **GitHub Actions** as its deployment source, pushes to `main` deploy the static website.
+The repository includes a manual GitHub Actions workflow at `.github/workflows/pages.yml`. To publish a live Pages URL, open **Settings → Pages** in this repository and set the build/deployment source to **GitHub Actions**. Then open **Actions → Deploy static website to GitHub Pages → Run workflow**. The connected GitHub integration can push source files but could not enable the Pages site through repository settings.
