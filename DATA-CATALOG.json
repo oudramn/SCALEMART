@@ -1,7 +1,7 @@
 {
-  "brand": "ScaleMart",
+  "brand": "Scale Mart International Ltd",
   "currency": "USD",
-  "note": "Curated front-end preview catalogue. Confirm current price, configuration, specifications and stock against the live ScaleMart listing.",
+  "note": "Legacy demonstration product records inherited from an unrelated ScaleMart catalogue. They are not confirmed as Scale Mart International Ltd stock, Uganda prices, or current specifications. Replace or verify each item with the company before accepting orders.",
   "products": [
     {
       "slug": "pennsylvania-7600-50hr",
@@ -138,5 +138,20 @@
       "price": "$288.75",
       "live_url": "https://scalemart.com/product/pennsylvania-56731a/"
     }
-  ]
+  ],
+  "contact": {
+    "website": "https://scalemartint.com/",
+    "phone_display": "0706 317841",
+    "phone_tel": "+256706317841",
+    "whatsapp_display": "+256 776 455072",
+    "whatsapp_url": "https://wa.me/256776455072",
+    "locations": [
+      "Wilson Road / Zaid Complex, near Arua Park, Kampala",
+      "Natete along Nalukolongo Road, near Shell, Kampala"
+    ],
+    "social": {
+      "x": "@scale_mart",
+      "instagram": "@scale_mart"
+    }
+  }
 }
