@@ -26,3 +26,13 @@
 ## Production limitations
 
 The cart is a preview only; no payment, live inventory, tax/shipping or order submission is integrated. Contact forms open a visitor's email application and do not store data on a server. Product photos are externally hosted catalogue images and need internet access. Image reuse permissions and product data should be confirmed with ScaleMart before production launch.
+
+
+## Layout and typography refinement
+
+- Short-page footer position uses a viewport-height flex layout: the main content region expands to fill available height.
+- Footer remains in normal document flow; it is not fixed over the content.
+- Long pages continue to grow naturally and push the footer below the content.
+- Display headings and product titles use Barlow Condensed.
+- Body copy and form controls use Source Sans 3.
+- The shared stylesheet is used by all 13 HTML pages.
