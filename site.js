@@ -303,11 +303,22 @@
   form?.addEventListener("submit", event => {
     event.preventDefault(); if (!form.reportValidity()) return;
     const data = new FormData(form);
-    const subject = encodeURIComponent("ScaleMart enquiry: " + (data.get("topic") || "Product question"));
-    const body = encodeURIComponent("Name: " + data.get("name") + "\nEmail: " + data.get("email") + "\nPhone: " + (data.get("phone") || "Not provided") +
-      "\nProduct / application: " + (data.get("interest") || "Not specified") + "\n\n" + data.get("message"));
-    location.href = "mailto:sales@scalemart.com?subject=" + subject + "&body=" + body;
-    $("#mail-note").hidden = false;
+    const message = [
+      "Hello Scale Mart International Ltd,",
+      "",
+      "Name: " + data.get("name"),
+      "Email: " + (data.get("email") || "Not provided"),
+      "Phone: " + (data.get("phone") || "Not provided"),
+      "Enquiry: " + (data.get("topic") || "Product question"),
+      "Product / application: " + (data.get("interest") || "Not specified"),
+      "",
+      data.get("message")
+    ].join("\n");
+    const whatsappUrl = "https://wa.me/256776455072?text=" + encodeURIComponent(message);
+    const opened = window.open(whatsappUrl, "_blank", "noopener,noreferrer");
+    if (!opened) location.href = whatsappUrl;
+    const note = $("#whatsapp-note");
+    if (note) note.hidden = false;
   });
   $$("[data-year]").forEach(el => el.textContent = new Date().getFullYear());
   updateCartCount();
